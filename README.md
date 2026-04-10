@@ -4,6 +4,8 @@ Text your dilemma, and three versions of your future self argue the case and for
 
 This is a standalone iMessage-native agent that leverages [@photon-ai/imessage-kit](https://github.com/photon-hq/imessage-kit) without modifying Photon’s codebase.
 
+<img width="698" height="1086" alt="future-me-courtroom-agent" src="https://github.com/user-attachments/assets/7c2ec47a-8dba-42c4-8c80-ef80e45cc18e" />
+
 ## Why This Project
 - Personal utility: turns vague dilemmas into concrete action.
 - Conversation-native: built fully around iMessage, no dashboard required.
