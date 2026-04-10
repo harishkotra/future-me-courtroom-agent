@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+.future-me-courtroom-memory.json
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+docs/

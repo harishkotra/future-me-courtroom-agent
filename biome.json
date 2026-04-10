@@ -1,0 +1,29 @@
+{
+    "$schema": "https://biomejs.dev/schemas/2.3.4/schema.json",
+    "files": {
+        "include": ["**/*"],
+        "ignore": ["node_modules/**", "dist/**", "package-lock.json", ".future-me-courtroom-memory.json"]
+    },
+    "formatter": {
+        "enabled": true,
+        "indentStyle": "space",
+        "indentWidth": 4,
+        "lineWidth": 120
+    },
+    "linter": {
+        "enabled": true,
+        "rules": {
+            "recommended": true,
+            "suspicious": {
+                "noExplicitAny": "off"
+            }
+        }
+    },
+    "javascript": {
+        "formatter": {
+            "quoteStyle": "single",
+            "semicolons": "asNeeded",
+            "trailingCommas": "es5"
+        }
+    }
+}
